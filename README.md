@@ -62,6 +62,6 @@ Through this project, I gained practical experience in:
 * AI-powered Chatbot Integration
 * Real-time Image Processing
 
-Author
+## Author
 
 Mohamed Aslam M
